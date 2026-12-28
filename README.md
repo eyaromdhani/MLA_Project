@@ -104,7 +104,7 @@ First_version.ipynb                   First version, kept for history
 app/                                  RoseCare application and pipeline
 data/external/                        The two external datasets
 results/                              Grid search and architecture figure
-report/                               Report (PDF) and its source
+report/                               Report (PDF) and its figures
 GUIDE_INSTALLATION.md                 Installation guide in French
 ```
 
